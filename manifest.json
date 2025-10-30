@@ -1,6 +1,6 @@
 {
-  "name": "আমার বই সংগ্রহ",
-  "short_name": "বই সংগ্রহ",
+  "name": "বই নিবাস",
+  "short_name": "বই নিবাস",
   "start_url": "index.html",
   "display": "standalone",
   "background_color": "#f7f8fa",
@@ -19,3 +19,4 @@
     }
   ]
 }
+
